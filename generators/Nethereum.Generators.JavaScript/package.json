@@ -4,7 +4,7 @@
   "description": "Code generator of Nethereum and Ethereum integration classes and projects ",
   "main": "app.js",
   "scripts": {
-    "build": "tsc --build",
+    "build": "node init && tsc --build",
     "clean": "tsc --build --clean"
   },
   "directories": {
